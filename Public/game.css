@@ -1,0 +1,6 @@
+#net{padding:6px 10px;max-height:34vh;overflow:auto;text-align:center}#net input,#net select{background:#20242a;color:#fff;border:1px solid #e7b84b;padding:8px;margin:3px;max-width:140px}#net button{margin:3px}
+#game{position:fixed;inset:0;background:#000;touch-action:none;user-select:none}#hud{position:absolute;inset:8px;pointer-events:none;text-align:center;text-shadow:0 1px 3px #000}
+#x{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:30px;text-shadow:0 0 8px #fff;pointer-events:none}
+#pad{position:absolute;left:0;right:0;bottom:8px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;padding:0 8px 0 150px}#pad button{opacity:.75}
+#stick{position:fixed;left:16px;bottom:30px;width:120px;height:120px;border-radius:50%;border:2px solid #e7b84b;background:#0005}
+#load{position:absolute;top:25%;left:10%;right:10%;background:#14161aee;padding:12px;text-align:center}#load button{margin:3px}
